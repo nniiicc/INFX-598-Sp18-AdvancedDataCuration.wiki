@@ -1,0 +1,6 @@
+- What works cities https://whatworkscities.bloomberg.org/ 
+- Data Synthesizer (how to use smart city data responsibly) https://github.com/DataResponsibly/DataSynthesizer + PDF of paper https://faculty.washington.edu/billhowe/publications/pdfs/howe17bloombergdatasynthesizer.pdf 
+- Dealing with Diversity in a Smart City https://pdfs.semanticscholar.org/bc60/d5dc7777c6928358ebc0581fbbd837104ca8.pdf 
+- Collective Curation https://medium.com/ideo-colab/collective-curation-new-lenses-for-experiencing-smart-cities-dcab40b450ce 
+- Human centered tools for open data release https://datasmart.ash.harvard.edu/news/article/a-better-way-to-release-your-citys-data-1048 
+- Smart Data Exchange https://readwrite.com/2017/10/06/smart-data-exchange-smart-city/ 
